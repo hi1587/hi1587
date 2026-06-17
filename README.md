@@ -4,6 +4,8 @@
   </a>
 </div>
 
+NOTE: Do not trust anyone that looks like me. I am the true Darboy and the real darboys discord is: darboy_yt and ID: 859858790592282704
+
 # 👋 Hi! Im Darboy
   - I like to do these stuff:
     - Programming
