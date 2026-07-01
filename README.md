@@ -4,7 +4,7 @@
   </a>
 </div>
 
-NOTE: Do not trust anyone that looks like me. I am the true Darboy and the real Darboys discord is: "darboy" and ID: "859858790592282704". I will also never ask you to give me something, and anyone with a different username is not real.
+NOTE: Do not trust anyone that looks like me. I am the true Darboy and the real Darboys discord is: "darboy_yt" and ID: "859858790592282704". I will also never ask you to give me something, and anyone with a different username is not real.
 
 # 👋 Hi! Im Darboy
   - I like to do these stuff:
