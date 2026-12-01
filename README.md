@@ -12,7 +12,6 @@ NOTE: Do not trust anyone that looks like me. I am the true Darboy and the real 
     - Coding
   - These are the languages i've learned:
     - ![Lua](https://github.com/hi1587/hi1587/blob/main/Lua.png)
-    - ![HTML](https://github.com/hi1587/hi1587/blob/main/HTML.png)
     - ![JSON](https://github.com/hi1587/hi1587/blob/main/json.png)
     - ![Python](https://github.com/hi1587/hi1587/blob/main/python.png)
     - ![JavaScript](https://github.com/hi1587/hi1587/blob/main/javascript.png)
