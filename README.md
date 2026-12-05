@@ -28,7 +28,6 @@ Thanks for understanding.
 
 <p align="left">
   <img src="https://github.com/hi1587/hi1587/blob/main/Lua.png" height="45" alt="Lua" />
-  <img src="https://github.com/hi1587/hi1587/blob/main/json.png" height="45" alt="JSON" />
   <img src="https://github.com/hi1587/hi1587/blob/main/python.png" height="45" alt="Python" />
   <img src="https://github.com/hi1587/hi1587/blob/main/javascript.png" height="45" alt="JavaScript" />
   <img src="https://github.com/hi1587/hi1587/blob/main/csharp.png" height="45" alt="C#" />
@@ -49,8 +48,9 @@ My social media links are currently unavailable.
 | Platform | Link |
 |---|---|
 | Discord | [Unavailable](https://github.com/hi1587/hi1587/blob/main/sorry.md) |
-| YouTube | [Unavailable](https://github.com/hi1587/hi1587/blob/main/sorry.md) |
 | Steam | [Unavailable](https://github.com/hi1587/hi1587/blob/main/sorry.md) |
+| ROBLOX | [Unavailable](https://github.com/hi1587/hi1587/blob/main/sorry.md) |
+| YouTube | [Unavailable](https://github.com/hi1587/hi1587/blob/main/sorry.md) |
 
 ---
 
